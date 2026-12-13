@@ -1,7 +1,7 @@
 window.MANGSEOL = {
-  letterTitle: '망설에게',
-  letterBody: '함께했던 순간들이 오래도록 좋은 기억으로 남았으면 좋겠어.\n앞으로도 웃으며 즐겁게 지내자.\n망설, 언제나 응원할게!',
-  signature: '— ASA',
-  musicFile: 'music.mp3',
-  musicVolume: 0.12
+  "letterTitle": "망설 길드 여러분께",
+  "letterBody": "안녕하세요, 망설 길드 여러분!\n\n어제 새롭게 길드에 들어오게 된 ASA입니다.\n아직은 서로 알아가는 단계지만, 앞으로 같이 게임도 하고 수다도 떨면서 자연스럽게 친해졌으면 좋겠습니다.\n\n새로운 길드에 들어온 기념으로 작은 홈페이지를 만들어 봤어요. 재미있게 봐주셨으면 좋겠습니다!\n\n앞으로 좋은 추억 많이 만들어요.\n잘 부탁드립니다! :)",
+  "signature": "— ASA 올림",
+  "musicFile": "music.mp3",
+  "musicVolume": 0.12
 };
